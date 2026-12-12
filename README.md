@@ -8,10 +8,16 @@ bundles, insiders, where the money came from, who sold – with transaction proo
 - 📸 **Screenshot me** – seal any post on X with a time stamp and a public SHA-256 fingerprint. Deleted or edited later, the seal stays. Free on [trueprint.xyz/seal](https://trueprint.xyz/seal), or reply `@TruePrintSeal` on X.
 
 **What we are building (public January 2027)**
-- 🔍 Token Check – rug patterns, holders, bundles and money trail
-- 🛡 Scam database – wallets only, never names, always with transaction proof
-- 📡 Sealed signals with a public track record – winners and losers
-- 📚 Learn – 250 crypto terms in plain English
+- 🔍 **Token Check** – rug patterns, holders, bundles, sell test and money trail. Solana, Robinhood Chain, Elysium and HyperEVM in depth; sell test on Base, BNB Chain and Ethereum
+- 🧑‍💻 **Deployer & wallet lookup** – what a creator launched before and how it ended
+- 🚨 **Rug feed & Called it** – every warning saved, checked again later, right or wrong
+- 📡 **Signals with a public track record** – sealed the second they are sent, revealed later, winners and losers
+- 🧠 **Smart-money alerts** – when wallets with a proven record buy
+- 🛡 **Scam database** – wallets only, never names, always with transaction proof, with the right to appeal
+- 🧱 **Projects on new chains** – roadmap vs. what really shipped, real usage, contract checks
+- 📊 **Top Coins research** – what the big projects promised and what they delivered
+- 📚 **Learn** – 250 crypto terms in plain English
+- 🔌 **API & AI integrations** – use our checks in your own tools
 
 **Coming to this GitHub**
 - Seal verifier – recompute our fingerprints yourself
