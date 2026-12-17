@@ -9,6 +9,7 @@ bundles, insiders, where the money came from, who sold – with transaction proo
 
 **What we are building (public January 2027)**
 - 🔍 **Token Check** – rug patterns, holders, bundles, sell test and money trail. Solana, Robinhood Chain, Elysium and HyperEVM in depth; sell test on Base, BNB Chain and Ethereum
+- 🤖 **X check on Robinhood Chain** – tag `@TruePrintSeal check` under a post with a contract address and get our on-chain check as a reply, sealed with a fingerprint. Free: 1 a day, members: 15 a day.
 - 🧑‍💻 **Deployer & wallet lookup** – what a creator launched before and how it ended
 - 🚨 **Rug feed & Called it** – every warning saved, checked again later, right or wrong
 - 📡 **Signals with a public track record** – sealed the second they are sent, revealed later, winners and losers
