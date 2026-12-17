@@ -19,10 +19,11 @@ bundles, insiders, where the money came from, who sold – with transaction proo
 - 📚 **Learn** – 250 crypto terms in plain English
 - 🔌 **API & AI integrations** – use our checks in your own tools
 
-**Coming to this GitHub**
-- Seal verifier – recompute our fingerprints yourself
-- Methodology – how our scores are calculated
-- Weekly seal lists and changelog
+**On this GitHub**
+- [Seal verifier](https://github.com/TrueprintSeal/seal-verifier) – recompute our fingerprints yourself
+- [Methodology](https://github.com/TrueprintSeal/methodology) – how our scores are calculated
+- [Seal archive](https://github.com/TrueprintSeal/seal-archive) – weekly signal fingerprints
+- [Changelog](https://github.com/TrueprintSeal/changelog) – what we built, and when
 
 We never trade for you, never hold your money and never ask for your seed phrase.
 Observation, not advice.
