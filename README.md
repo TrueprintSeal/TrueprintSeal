@@ -28,3 +28,8 @@ We never trade for you, never hold your money and never ask for your seed phrase
 Observation, not advice.
 
 🌐 [trueprint.xyz](https://trueprint.xyz) · 𝕏 [@TruePrintSeal](https://x.com/TruePrintSeal)
+
+### Official channels
+X [@TruePrintSeal](https://x.com/TruePrintSeal) · [trueprint.xyz](https://trueprint.xyz) · Support: trueprint@proton.me · Telegram: members only, opens at launch.
+
+**No token yet.** Our own token comes with the launch in January 2027 – any TRUEPRINT token before launch day is fake. [Details](https://trueprint.xyz/roadmap#token)
