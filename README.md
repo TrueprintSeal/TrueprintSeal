@@ -1,6 +1,6 @@
 # TRUEPRINT – The School of Crypto
 
-**Independent blockchain intelligence you can verify** Proof, not hype. Product first. Token later.
+**Independent blockchain intelligence you can verify.** Proof, not hype. Product first. Token later.
 
 Risk checks · Sealed records · Wallet intelligence and smart-money research (in development)
 
@@ -23,7 +23,7 @@ TRUEPRINT reads new tokens on-chain and shows what the chart does not: bundles, 
 - **Scam database** – wallets only, never names, always with transaction proof, with the right to appeal.
 - **Projects on new chains** – roadmap vs. what really shipped, real usage, contract checks.
 - **Top Coins research** – what the big projects promised and what they delivered.
-- **Learn** – 260 crypto terms in plain English.
+- **Learn** – 260+ crypto terms in plain English.
 - **API and AI integrations** – use our checks in your own tools.
 
 ## Documentation
