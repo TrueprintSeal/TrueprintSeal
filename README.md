@@ -1,14 +1,16 @@
 # TRUEPRINT – The School of Crypto
 
-**Proof, not hype. Product first. Token later.**
+**Blockchain intelligence you can verify.** Proof, not hype. Product first. Token later.
 
-TRUEPRINT reads new tokens on-chain and shows what the chart does not: bundles, insiders, where the money came from, who sold – with transaction proof.
+Risk checks · Sealed records · Wallet intelligence and smart-money research (in development)
 
-[trueprint.xyz](https://trueprint.xyz) · [Roadmap](https://trueprint.xyz/roadmap) · [@TruePrintSeal](https://x.com/TruePrintSeal)
+TRUEPRINT reads new tokens on-chain and shows what the chart does not: bundles, signs of linked wallets, where the money came from, who sold – with transaction proof. Where there is no clear proof, we say "possible" or "unknown".
+
+[Website](https://trueprint.xyz) · [Roadmap](https://trueprint.xyz/roadmap) · [Whitepaper](https://github.com/TrueprintSeal/methodology/blob/main/papers/v0.1.1/WHITEPAPER.pdf) · [Technical Paper](https://github.com/TrueprintSeal/methodology/blob/main/papers/v0.1.1/TECHNICAL_PAPER.pdf) · [Founder's Journal](https://github.com/TrueprintSeal/methodology/blob/main/papers/v0.1.1/FOUNDERS_JOURNAL.pdf) · [X](https://x.com/TruePrintSeal)
 
 ## Live
 
-- **Screenshot me** – seal any post on X with a time stamp and a public SHA-256 fingerprint. Deleted or edited later, the seal stays. Free on [trueprint.xyz/seal](https://trueprint.xyz/seal), or reply `@TruePrintSeal` on X.
+- **Screenshot me** – seal any post on X with the time we captured it and a public SHA-256 fingerprint. Deleted or edited later, the seal stays. The fingerprint shows the content is unchanged; it is not an independent proof of time (that layer is planned). Free on [trueprint.xyz/seal](https://trueprint.xyz/seal), or reply `@TruePrintSeal` on X.
 
 ## In development (public launch planned for 2027)
 
@@ -39,7 +41,7 @@ Every function in our documents is labelled Public, Internal, Local or Planned. 
 
 X [@TruePrintSeal](https://x.com/TruePrintSeal) · [trueprint.xyz](https://trueprint.xyz) · Support: trueprint@proton.me · Telegram: members only, opens at launch.
 
-**No token exists yet.** Any token called TRUEPRINT is not ours. If we ever launch one, the date and the one official contract address will be announced only on [trueprint.xyz/official](https://trueprint.xyz/official) and [@TruePrintSeal](https://x.com/TruePrintSeal).
+**No token exists yet.** Any token called TRUEPRINT is not ours. If we ever launch one, the date and the one official contract address will be published only on [trueprint.xyz/official](https://trueprint.xyz/official), [@TruePrintSeal](https://x.com/TruePrintSeal) and this GitHub account. Anything else is unverified.
 
 We never trade for you, never hold your money and never ask for your seed phrase.
 Observation, not advice.
