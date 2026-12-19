@@ -1,6 +1,6 @@
 # TRUEPRINT – The School of Crypto
 
-**Blockchain intelligence you can verify.** Proof, not hype. Product first. Token later.
+**Independent blockchain intelligence you can verify** Proof, not hype. Product first. Token later.
 
 Risk checks · Sealed records · Wallet intelligence and smart-money research (in development)
 
