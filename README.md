@@ -1,6 +1,8 @@
 # TRUEPRINT – The School of Crypto
 
-**Independent blockchain intelligence you can verify.** Proof, not hype. Product first. Token later.
+**Blockchain intelligence you can verify.** Proof, not hype. Product first. Token later.
+
+TRUEPRINT is an independent blockchain intelligence platform. Product launch targeted for **Q1 2027** (a target, not a promise).
 
 Risk checks · Sealed records · Wallet intelligence and smart-money research (in development)
 
@@ -12,7 +14,7 @@ TRUEPRINT reads new tokens on-chain and shows what the chart does not: bundles, 
 
 - **Screenshot me** – seal any post on X with the time we captured it and a public SHA-256 fingerprint. Deleted or edited later, the seal stays. The fingerprint shows the content is unchanged; it is not an independent proof of time (that layer is planned). Free on [trueprint.xyz/seal](https://trueprint.xyz/seal), or reply `@TruePrintSeal` on X.
 
-## In development (public launch planned for 2027)
+## In development (product launch targeted for Q1 2027)
 
 - **Token Check** – rug patterns, holders, bundles, sell test and money trail. Solana, Robinhood Chain, Elysium and HyperEVM in depth; sell test on Base, BNB Chain and Ethereum.
 - **X check on Robinhood Chain** – tag `@TruePrintSeal check` under a post with a contract address and get our on-chain check as a reply, sealed with a fingerprint. Free: 1 a day, members: 15 a day.
@@ -23,8 +25,19 @@ TRUEPRINT reads new tokens on-chain and shows what the chart does not: bundles, 
 - **Scam database** – wallets only, never names, always with transaction proof, with the right to appeal.
 - **Projects on new chains** – roadmap vs. what really shipped, real usage, contract checks.
 - **Top Coins research** – what the big projects promised and what they delivered.
-- **Learn** – 260+ crypto terms in plain English.
+- **Learn** – 250+ crypto terms in plain English.
 - **API and AI integrations** – use our checks in your own tools.
+
+## Strategic roadmap
+
+| Phase | Status |
+|---|---|
+| 1. TRUEPRINT Platform | IN DEVELOPMENT |
+| 2. TRUEPRINT Intelligence API | PLANNED |
+| 3. TRUEPRINT Data & Licensing | LONG-TERM |
+| 4. TRUEPRINT Enterprise Intelligence | STRATEGIC VISION |
+
+Product first. Token later. Details and dates: [trueprint.xyz/roadmap](https://trueprint.xyz/roadmap). Planned features and timelines depend on technical readiness, validation and applicable requirements.
 
 ## Documentation
 
@@ -41,7 +54,7 @@ Every function in our documents is labelled Public, Internal, Local or Planned. 
 
 X [@TruePrintSeal](https://x.com/TruePrintSeal) · [trueprint.xyz](https://trueprint.xyz) · Support: trueprint@proton.me · Telegram: members only, opens at launch.
 
-**No token exists yet.** Any token called TRUEPRINT is not ours. If we ever launch one, the date and the one official contract address will be published only on [trueprint.xyz/official](https://trueprint.xyz/official), [@TruePrintSeal](https://x.com/TruePrintSeal) and this GitHub account. Anything else is unverified.
+**No token exists yet.** Token launch is planned after the product launch; no official launch date has been announced. Any token called TRUEPRINT is not ours. Token contract address: TBA (To be announced). New official channels and the one official contract address, if one ever exists, are only announced on [trueprint.xyz/official](https://trueprint.xyz/official) and on X ([@TruePrintSeal](https://x.com/TruePrintSeal)).
 
 We never trade for you, never hold your money and never ask for your seed phrase.
 Observation, not advice.
